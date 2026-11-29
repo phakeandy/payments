@@ -40,7 +40,7 @@ git switch main && git merge --ff-only upstream/main   # 或 gh repo sync
 - `tools/episodes.tsv` —— 每集起止时间，脚本读它。
 - `media/ep01..24.txt` —— 全 24 集逐句转录（141,054 词，绝对时间戳）。
 
-## 讲义进度（12 / 24）
+## 讲义进度（24 / 24）
 
 每篇 ~500–1900 行。格式统一：**英文原句（带 `[h:mm:ss]`）+ 中文译文 + 💡 注解**。
 
@@ -53,13 +53,25 @@ git switch main && git merge --ff-only upstream/main   # 或 gh repo sync
 | 05 | `ep05-wallet-api.md` | 624 | 最小单位、settlement 账户、keyset 分页 |
 | 06 | `ep06-transfers.md` | 612 | 行锁、死锁 40P01、full jitter |
 | 07 | `ep07-idempotency.md` | 601 | 幂等键、claim=lease |
+| 08 | `ep08-auth.md` | 1436 | argon2id、EdDSA、refresh 轮换与复用检测 |
+| 09 | `ep09-grpc.md` | 1017 | proto 演进、错误码即 API、deadline 预算 |
+| 10 | `ep10-gateway.md` | 1585 | 路由、鉴权、令牌桶限流、Lua 原子性 |
 | 11 | `ep11-outbox.md` | 637 | 双写、outbox、JetStream |
 | 12 | `ep12-saga.md` | 699 | saga、hold/capture、版本号 |
 | 13 | `ep13-notification.md` | 1379 | 至少一次投递、死信、CSV 之外的一切 |
+| 14 | `ep14-observability.md` | 1890 | 指标、trace、exemplar、采样 |
+| 15 | `ep15-testing.md` | 910 | 测试金字塔、testcontainers、race/fuzz/k6 |
+| 16 | `ep16-shipping.md` | 1501 | 镜像、迁移、健康检查、退出码 |
+| 17 | `ep17-webhooks.md` | 1503 | 出站投递、签名、重试与禁用 |
 | 18 | `ep18-fx.md` | 1653 | 精确十进制、舍入方向、四笔分录 |
+| 19 | `ep19-fraud.md` | 1153 | 规则引擎、误报与漏报、决策留痕 |
 | 20 | `ep20-reconciliation.md` | 1922 | 对账、选主、snapshot、CSV 报表 |
+| 21 | `ep21-security.md` | 1810 | mTLS、DB 角色、审计、fail closed |
+| 22 | `ep22-performance.md` | 1481 | 基线纪律、benchstat、索引与 bulkhead |
+| 23 | `ep23-kubernetes.md` | 1368 | Helm、探针、连接老化、PDB、HPA |
+| 24 | `ep24-chaos.md` | 1668 | 六条断言、故障注入、重放与对账 |
 
-待写（批次 4 / 5）：08 09 10 14 15 16 17 19 21 22 23 24。
+全部写完后跑了校验脚本（0 处缺译文）；每篇的英文引文都与 `media/` 里同时间戳的转录行逐字比对过。
 
 ## 校验
 
